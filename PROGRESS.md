@@ -1,32 +1,32 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-11-29 20:34_  
-_Current streak: 🔥 14 day(s)_
+_Last updated: 2026-11-30 10:06_  
+_Current streak: 🔥 15 day(s)_
 
 ## Overview
 
-- **Attempted:** 69 / 228 problems
-- **Mastered:** 69
+- **Attempted:** 72 / 228 problems
+- **Mastered:** 72
 - **Still struggling:** 0
-- **Not yet attempted:** 159
+- **Not yet attempted:** 156
 
 ## Progress by Topic
 
 | Topic | Attempted | Mastered | Total |
 |---|---|---|---|
 | Arrays & Hashing | 9/14 | 9 | 14 |
-| Two Pointers | 4/12 | 4 | 12 |
+| Two Pointers | 5/12 | 5 | 12 |
 | Sliding Window | 5/12 | 5 | 12 |
 | Stack | 1/9 | 1 | 9 |
 | Binary Search | 1/14 | 1 | 14 |
-| Linked List | 4/21 | 4 | 21 |
+| Linked List | 5/21 | 5 | 21 |
 | Trees | 4/29 | 4 | 29 |
 | Tries | 3/6 | 3 | 6 |
 | Heap | 4/13 | 4 | 13 |
 | Backtracking | 2/18 | 2 | 18 |
 | Graphs | 5/20 | 5 | 20 |
 | 1D DP | 5/16 | 5 | 16 |
-| 2D DP | 4/11 | 4 | 11 |
+| 2D DP | 5/11 | 5 | 11 |
 | Greedy | 4/8 | 4 | 8 |
 | Intervals | 5/9 | 5 | 9 |
 | Math & Geometry | 6/9 | 6 | 9 |
@@ -57,7 +57,7 @@ _Current streak: 🔥 14 day(s)_
 - [x] Two Sum II
 - [x] 3Sum
 - [x] Container With Most Water
-- [ ] Trapping Rain Water
+- [x] Trapping Rain Water
 - [ ] 3Sum Closest
 - [ ] Sort Colors
 - [ ] Rotate Array
@@ -116,7 +116,7 @@ _Current streak: 🔥 14 day(s)_
 - [x] Merge Two Sorted Lists
 - [x] Reorder List
 - [x] Remove Nth Node From End
-- [ ] Copy List with Random Pointer
+- [x] Copy List with Random Pointer
 - [ ] Add Two Numbers
 - [ ] LRU Cache
 - [ ] Merge K Sorted Lists
@@ -260,7 +260,7 @@ _Current streak: 🔥 14 day(s)_
 - [x] Longest Common Subsequence
 - [x] Best Time to Buy Stock w/ Cooldown
 - [x] Coin Change II
-- [ ] Target Sum
+- [x] Target Sum
 - [ ] Interleaving String
 - [ ] Longest Increasing Path in Matrix
 - [ ] Distinct Subsequences
