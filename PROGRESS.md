@@ -1,14 +1,14 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-11-28 13:28_  
-_Current streak: 🔥 13 day(s)_
+_Last updated: 2026-11-29 20:34_  
+_Current streak: 🔥 14 day(s)_
 
 ## Overview
 
-- **Attempted:** 68 / 228 problems
-- **Mastered:** 68
+- **Attempted:** 69 / 228 problems
+- **Mastered:** 69
 - **Still struggling:** 0
-- **Not yet attempted:** 160
+- **Not yet attempted:** 159
 
 ## Progress by Topic
 
@@ -20,7 +20,7 @@ _Current streak: 🔥 13 day(s)_
 | Stack | 1/9 | 1 | 9 |
 | Binary Search | 1/14 | 1 | 14 |
 | Linked List | 4/21 | 4 | 21 |
-| Trees | 3/29 | 3 | 29 |
+| Trees | 4/29 | 4 | 29 |
 | Tries | 3/6 | 3 | 6 |
 | Heap | 4/13 | 4 | 13 |
 | Backtracking | 2/18 | 2 | 18 |
@@ -139,7 +139,7 @@ _Current streak: 🔥 13 day(s)_
 - [x] Invert Binary Tree
 - [x] Maximum Depth of Binary Tree
 - [x] Diameter of Binary Tree
-- [ ] Balanced Binary Tree
+- [x] Balanced Binary Tree
 - [ ] Same Tree
 - [ ] Subtree of Another Tree
 - [ ] Lowest Common Ancestor of BST
