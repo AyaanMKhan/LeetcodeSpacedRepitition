@@ -259,26 +259,29 @@
       "recall_ratings": []
     },
     "Valid Parentheses": {
-      "easiness": 2.65,
+      "easiness": 2.8,
       "difficulty": "Easy",
       "topic": "Stack",
-      "interval": 3,
-      "repetitions": 1,
-      "next_review": "2026-10-15",
-      "last_review": "2026-10-12",
+      "interval": 7,
+      "repetitions": 2,
+      "next_review": "2026-12-08",
+      "last_review": "2026-12-01",
       "recall_ratings": [
+        3,
         3
       ]
     },
     "Min Stack": {
-      "easiness": 2.5,
+      "easiness": 2.65,
       "difficulty": "Medium",
       "topic": "Stack",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-04",
+      "last_review": "2026-12-01",
+      "recall_ratings": [
+        3
+      ]
     },
     "Evaluate Reverse Polish Notation": {
       "easiness": 2.5,
@@ -1652,15 +1655,16 @@
       ]
     },
     "Multiply Strings": {
-      "easiness": 1.85,
+      "easiness": 1.7,
       "difficulty": "Medium",
       "topic": "Math & Geometry",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-01",
-      "last_review": "2026-11-30",
+      "next_review": "2026-12-02",
+      "last_review": "2026-12-01",
       "recall_ratings": [
         1,
+        2,
         2,
         2
       ]
@@ -1715,27 +1719,30 @@
       ]
     },
     "Reverse Bits": {
-      "easiness": 1.8,
+      "easiness": 1.45,
       "difficulty": "Easy",
       "topic": "Bit Manipulation",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-01",
-      "last_review": "2026-11-30",
+      "next_review": "2026-12-02",
+      "last_review": "2026-12-01",
       "recall_ratings": [
+        1,
         1,
         1
       ]
     },
     "Missing Number": {
-      "easiness": 2.5,
+      "easiness": 2.65,
       "difficulty": "Easy",
       "topic": "Bit Manipulation",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-04",
+      "last_review": "2026-12-01",
+      "recall_ratings": [
+        3
+      ]
     },
     "Sum of Two Integers": {
       "easiness": 2.5,
@@ -2560,21 +2567,21 @@
     "card_format_version": 2,
     "review_per_day": 1
   },
-  "streak": 15,
-  "last_session": "2026-11-30",
+  "streak": 16,
+  "last_session": "2026-12-01",
   "today_list": [
-    14,
-    40,
+    148,
     147,
     142,
-    115
+    21,
+    22
   ],
-  "today_date": "2026-11-30",
+  "today_date": "2026-12-01",
   "today_done": [
-    14,
-    40,
+    148,
     147,
     142,
-    115
+    21,
+    22
   ]
 }

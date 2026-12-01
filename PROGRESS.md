@@ -1,14 +1,14 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-11-30 10:06_  
-_Current streak: 🔥 15 day(s)_
+_Last updated: 2026-12-01 11:06_  
+_Current streak: 🔥 16 day(s)_
 
 ## Overview
 
-- **Attempted:** 72 / 228 problems
-- **Mastered:** 72
+- **Attempted:** 74 / 228 problems
+- **Mastered:** 74
 - **Still struggling:** 0
-- **Not yet attempted:** 156
+- **Not yet attempted:** 154
 
 ## Progress by Topic
 
@@ -17,7 +17,7 @@ _Current streak: 🔥 15 day(s)_
 | Arrays & Hashing | 9/14 | 9 | 14 |
 | Two Pointers | 5/12 | 5 | 12 |
 | Sliding Window | 5/12 | 5 | 12 |
-| Stack | 1/9 | 1 | 9 |
+| Stack | 2/9 | 2 | 9 |
 | Binary Search | 1/14 | 1 | 14 |
 | Linked List | 5/21 | 5 | 21 |
 | Trees | 4/29 | 4 | 29 |
@@ -30,7 +30,7 @@ _Current streak: 🔥 15 day(s)_
 | Greedy | 4/8 | 4 | 8 |
 | Intervals | 5/9 | 5 | 9 |
 | Math & Geometry | 6/9 | 6 | 9 |
-| Bit Manipulation | 3/7 | 3 | 7 |
+| Bit Manipulation | 4/7 | 4 | 7 |
 
 ## Checklist
 
@@ -84,7 +84,7 @@ _Current streak: 🔥 15 day(s)_
 ### Stack
 
 - [x] Valid Parentheses
-- [ ] Min Stack
+- [x] Min Stack
 - [ ] Evaluate Reverse Polish Notation
 - [ ] Generate Parentheses
 - [ ] Daily Temperatures
@@ -309,6 +309,6 @@ _Current streak: 🔥 15 day(s)_
 - [x] Number of 1 Bits
 - [x] Counting Bits
 - [ ] Reverse Bits
-- [ ] Missing Number
+- [x] Missing Number
 - [ ] Sum of Two Integers
 - [ ] Reverse Integer
