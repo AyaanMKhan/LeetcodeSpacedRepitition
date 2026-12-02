@@ -344,14 +344,15 @@
       "recall_ratings": []
     },
     "Binary Search": {
-      "easiness": 2.65,
+      "easiness": 2.8,
       "difficulty": "Easy",
       "topic": "Binary Search",
-      "interval": 3,
-      "repetitions": 1,
-      "next_review": "2026-11-21",
-      "last_review": "2026-11-18",
+      "interval": 7,
+      "repetitions": 2,
+      "next_review": "2026-12-09",
+      "last_review": "2026-12-02",
       "recall_ratings": [
+        3,
         3
       ]
     },
@@ -798,14 +799,16 @@
       ]
     },
     "Task Scheduler": {
-      "easiness": 2.5,
+      "easiness": 2.15,
       "difficulty": "Medium",
       "topic": "Heap",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "next_review": "2026-12-03",
+      "last_review": "2026-12-02",
+      "recall_ratings": [
+        1
+      ]
     },
     "Design Twitter": {
       "easiness": 2.5,
@@ -1339,14 +1342,16 @@
       ]
     },
     "Interleaving String": {
-      "easiness": 2.5,
+      "easiness": 2.15,
       "difficulty": "Medium",
       "topic": "2D DP",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "next_review": "2026-12-03",
+      "last_review": "2026-12-02",
+      "recall_ratings": [
+        1
+      ]
     },
     "Longest Increasing Path in Matrix": {
       "easiness": 2.5,
@@ -1655,18 +1660,19 @@
       ]
     },
     "Multiply Strings": {
-      "easiness": 1.7,
+      "easiness": 1.85,
       "difficulty": "Medium",
       "topic": "Math & Geometry",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-12-02",
-      "last_review": "2026-12-01",
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-05",
+      "last_review": "2026-12-02",
       "recall_ratings": [
         1,
         2,
         2,
-        2
+        2,
+        3
       ]
     },
     "Detect Squares": {
@@ -1719,17 +1725,18 @@
       ]
     },
     "Reverse Bits": {
-      "easiness": 1.45,
+      "easiness": 1.6,
       "difficulty": "Easy",
       "topic": "Bit Manipulation",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-12-02",
-      "last_review": "2026-12-01",
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-05",
+      "last_review": "2026-12-02",
       "recall_ratings": [
         1,
         1,
-        1
+        1,
+        3
       ]
     },
     "Missing Number": {
@@ -2567,21 +2574,21 @@
     "card_format_version": 2,
     "review_per_day": 1
   },
-  "streak": 16,
-  "last_session": "2026-12-01",
+  "streak": 17,
+  "last_session": "2026-12-02",
   "today_list": [
-    148,
+    68,
     147,
     142,
-    21,
-    22
+    29,
+    116
   ],
-  "today_date": "2026-12-01",
+  "today_date": "2026-12-02",
   "today_done": [
-    148,
+    68,
     147,
     142,
-    21,
-    22
+    29,
+    116
   ]
 }

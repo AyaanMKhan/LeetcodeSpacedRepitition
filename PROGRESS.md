@@ -1,14 +1,14 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-12-01 11:06_  
-_Current streak: 🔥 16 day(s)_
+_Last updated: 2026-12-02 12:47_  
+_Current streak: 🔥 17 day(s)_
 
 ## Overview
 
-- **Attempted:** 74 / 228 problems
-- **Mastered:** 74
+- **Attempted:** 76 / 228 problems
+- **Mastered:** 76
 - **Still struggling:** 0
-- **Not yet attempted:** 154
+- **Not yet attempted:** 152
 
 ## Progress by Topic
 
@@ -29,8 +29,8 @@ _Current streak: 🔥 16 day(s)_
 | 2D DP | 5/11 | 5 | 11 |
 | Greedy | 4/8 | 4 | 8 |
 | Intervals | 5/9 | 5 | 9 |
-| Math & Geometry | 6/9 | 6 | 9 |
-| Bit Manipulation | 4/7 | 4 | 7 |
+| Math & Geometry | 7/9 | 7 | 9 |
+| Bit Manipulation | 5/7 | 5 | 7 |
 
 ## Checklist
 
@@ -299,7 +299,7 @@ _Current streak: 🔥 16 day(s)_
 - [x] Happy Number
 - [x] Plus One
 - [x] Pow(x, n)
-- [ ] Multiply Strings
+- [x] Multiply Strings
 - [ ] Detect Squares
 - [ ] Convert 1D Array Into 2D Array
 
@@ -308,7 +308,7 @@ _Current streak: 🔥 16 day(s)_
 - [x] Single Number
 - [x] Number of 1 Bits
 - [x] Counting Bits
-- [ ] Reverse Bits
+- [x] Reverse Bits
 - [x] Missing Number
 - [ ] Sum of Two Integers
 - [ ] Reverse Integer
