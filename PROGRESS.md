@@ -1,14 +1,14 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-12-02 12:47_  
-_Current streak: 🔥 17 day(s)_
+_Last updated: 2026-12-03 18:35_  
+_Current streak: 🔥 18 day(s)_
 
 ## Overview
 
-- **Attempted:** 76 / 228 problems
-- **Mastered:** 76
+- **Attempted:** 78 / 228 problems
+- **Mastered:** 78
 - **Still struggling:** 0
-- **Not yet attempted:** 152
+- **Not yet attempted:** 150
 
 ## Progress by Topic
 
@@ -17,16 +17,16 @@ _Current streak: 🔥 17 day(s)_
 | Arrays & Hashing | 9/14 | 9 | 14 |
 | Two Pointers | 5/12 | 5 | 12 |
 | Sliding Window | 5/12 | 5 | 12 |
-| Stack | 2/9 | 2 | 9 |
+| Stack | 3/9 | 3 | 9 |
 | Binary Search | 1/14 | 1 | 14 |
-| Linked List | 5/21 | 5 | 21 |
+| Linked List | 4/21 | 4 | 21 |
 | Trees | 4/29 | 4 | 29 |
 | Tries | 3/6 | 3 | 6 |
-| Heap | 4/13 | 4 | 13 |
+| Heap | 5/13 | 5 | 13 |
 | Backtracking | 2/18 | 2 | 18 |
 | Graphs | 5/20 | 5 | 20 |
 | 1D DP | 5/16 | 5 | 16 |
-| 2D DP | 5/11 | 5 | 11 |
+| 2D DP | 6/11 | 6 | 11 |
 | Greedy | 4/8 | 4 | 8 |
 | Intervals | 5/9 | 5 | 9 |
 | Math & Geometry | 7/9 | 7 | 9 |
@@ -85,7 +85,7 @@ _Current streak: 🔥 17 day(s)_
 
 - [x] Valid Parentheses
 - [x] Min Stack
-- [ ] Evaluate Reverse Polish Notation
+- [x] Evaluate Reverse Polish Notation
 - [ ] Generate Parentheses
 - [ ] Daily Temperatures
 - [ ] Car Fleet
@@ -115,7 +115,7 @@ _Current streak: 🔥 17 day(s)_
 - [x] Reverse Linked List
 - [x] Merge Two Sorted Lists
 - [x] Reorder List
-- [x] Remove Nth Node From End
+- [ ] Remove Nth Node From End
 - [x] Copy List with Random Pointer
 - [ ] Add Two Numbers
 - [ ] LRU Cache
@@ -181,7 +181,7 @@ _Current streak: 🔥 17 day(s)_
 - [x] Last Stone Weight
 - [x] K Closest Points to Origin
 - [x] Kth Largest Element in an Array
-- [ ] Task Scheduler
+- [x] Task Scheduler
 - [ ] Design Twitter
 - [ ] Find Median from Data Stream
 - [ ] Rearrange String k Distance Apart
@@ -261,7 +261,7 @@ _Current streak: 🔥 17 day(s)_
 - [x] Best Time to Buy Stock w/ Cooldown
 - [x] Coin Change II
 - [x] Target Sum
-- [ ] Interleaving String
+- [x] Interleaving String
 - [ ] Longest Increasing Path in Matrix
 - [ ] Distinct Subsequences
 - [ ] Edit Distance

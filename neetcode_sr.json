@@ -284,14 +284,16 @@
       ]
     },
     "Evaluate Reverse Polish Notation": {
-      "easiness": 2.5,
+      "easiness": 2.65,
       "difficulty": "Medium",
       "topic": "Stack",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-06",
+      "last_review": "2026-12-03",
+      "recall_ratings": [
+        3
+      ]
     },
     "Generate Parentheses": {
       "easiness": 2.5,
@@ -357,14 +359,16 @@
       ]
     },
     "Search a 2D Matrix": {
-      "easiness": 2.5,
+      "easiness": 2.35,
       "difficulty": "Medium",
       "topic": "Binary Search",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "next_review": "2026-12-04",
+      "last_review": "2026-12-03",
+      "recall_ratings": [
+        2
+      ]
     },
     "Koko Eating Bananas": {
       "easiness": 2.5,
@@ -461,17 +465,18 @@
       ]
     },
     "Remove Nth Node From End": {
-      "easiness": 2.35,
+      "easiness": 2.2,
       "difficulty": "Medium",
       "topic": "Linked List",
-      "interval": 3,
-      "repetitions": 1,
-      "next_review": "2026-10-18",
-      "last_review": "2026-10-15",
+      "interval": 1,
+      "repetitions": 0,
+      "next_review": "2026-12-04",
+      "last_review": "2026-12-03",
       "recall_ratings": [
         2,
         2,
-        3
+        3,
+        2
       ]
     },
     "Copy List with Random Pointer": {
@@ -799,15 +804,16 @@
       ]
     },
     "Task Scheduler": {
-      "easiness": 2.15,
+      "easiness": 2.3,
       "difficulty": "Medium",
       "topic": "Heap",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-12-03",
-      "last_review": "2026-12-02",
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-06",
+      "last_review": "2026-12-03",
       "recall_ratings": [
-        1
+        1,
+        3
       ]
     },
     "Design Twitter": {
@@ -1342,15 +1348,16 @@
       ]
     },
     "Interleaving String": {
-      "easiness": 2.15,
+      "easiness": 2.3,
       "difficulty": "Medium",
       "topic": "2D DP",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-12-03",
-      "last_review": "2026-12-02",
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-06",
+      "last_review": "2026-12-03",
       "recall_ratings": [
-        1
+        1,
+        3
       ]
     },
     "Longest Increasing Path in Matrix": {
@@ -2574,21 +2581,21 @@
     "card_format_version": 2,
     "review_per_day": 1
   },
-  "streak": 17,
-  "last_session": "2026-12-02",
+  "streak": 18,
+  "last_session": "2026-12-03",
   "today_list": [
+    23,
+    116,
     68,
-    147,
-    142,
-    29,
-    116
+    39,
+    30
   ],
-  "today_date": "2026-12-02",
+  "today_date": "2026-12-03",
   "today_done": [
+    23,
+    116,
     68,
-    147,
-    142,
-    29,
-    116
+    39,
+    30
   ]
 }
