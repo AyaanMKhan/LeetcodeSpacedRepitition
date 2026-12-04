@@ -359,15 +359,16 @@
       ]
     },
     "Search a 2D Matrix": {
-      "easiness": 2.35,
+      "easiness": 2.5,
       "difficulty": "Medium",
       "topic": "Binary Search",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-12-04",
-      "last_review": "2026-12-03",
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-07",
+      "last_review": "2026-12-04",
       "recall_ratings": [
-        2
+        2,
+        3
       ]
     },
     "Koko Eating Bananas": {
@@ -465,18 +466,19 @@
       ]
     },
     "Remove Nth Node From End": {
-      "easiness": 2.2,
+      "easiness": 2.35,
       "difficulty": "Medium",
       "topic": "Linked List",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-12-04",
-      "last_review": "2026-12-03",
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-07",
+      "last_review": "2026-12-04",
       "recall_ratings": [
         2,
         2,
         3,
-        2
+        2,
+        3
       ]
     },
     "Copy List with Random Pointer": {
@@ -585,14 +587,16 @@
       ]
     },
     "Same Tree": {
-      "easiness": 2.5,
+      "easiness": 2.65,
       "difficulty": "Easy",
       "topic": "Trees",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-07",
+      "last_review": "2026-12-04",
+      "recall_ratings": [
+        3
+      ]
     },
     "Subtree of Another Tree": {
       "easiness": 2.5,
@@ -850,16 +854,17 @@
       ]
     },
     "Combination Sum": {
-      "easiness": 2.35,
+      "easiness": 2.5,
       "difficulty": "Medium",
       "topic": "Backtracking",
-      "interval": 3,
-      "repetitions": 1,
-      "next_review": "2026-12-01",
-      "last_review": "2026-11-28",
+      "interval": 7,
+      "repetitions": 2,
+      "next_review": "2026-12-11",
+      "last_review": "2026-12-04",
       "recall_ratings": [
         2,
         2,
+        3,
         3
       ]
     },
@@ -1683,14 +1688,16 @@
       ]
     },
     "Detect Squares": {
-      "easiness": 2.5,
+      "easiness": 2.15,
       "difficulty": "Medium",
       "topic": "Math & Geometry",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "next_review": "2026-12-05",
+      "last_review": "2026-12-04",
+      "recall_ratings": [
+        1
+      ]
     },
     "Single Number": {
       "easiness": 2.65,
@@ -2581,21 +2588,21 @@
     "card_format_version": 2,
     "review_per_day": 1
   },
-  "streak": 18,
-  "last_session": "2026-12-03",
+  "streak": 19,
+  "last_session": "2026-12-04",
   "today_list": [
-    23,
-    116,
-    68,
+    49,
+    30,
     39,
-    30
+    72,
+    143
   ],
-  "today_date": "2026-12-03",
+  "today_date": "2026-12-04",
   "today_done": [
-    23,
-    116,
-    68,
+    49,
+    30,
     39,
-    30
+    72,
+    143
   ]
 }

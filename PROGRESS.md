@@ -1,14 +1,14 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-12-03 18:35_  
-_Current streak: 🔥 18 day(s)_
+_Last updated: 2026-12-04 12:19_  
+_Current streak: 🔥 19 day(s)_
 
 ## Overview
 
-- **Attempted:** 78 / 228 problems
-- **Mastered:** 78
+- **Attempted:** 81 / 228 problems
+- **Mastered:** 81
 - **Still struggling:** 0
-- **Not yet attempted:** 150
+- **Not yet attempted:** 147
 
 ## Progress by Topic
 
@@ -18,9 +18,9 @@ _Current streak: 🔥 18 day(s)_
 | Two Pointers | 5/12 | 5 | 12 |
 | Sliding Window | 5/12 | 5 | 12 |
 | Stack | 3/9 | 3 | 9 |
-| Binary Search | 1/14 | 1 | 14 |
-| Linked List | 4/21 | 4 | 21 |
-| Trees | 4/29 | 4 | 29 |
+| Binary Search | 2/14 | 2 | 14 |
+| Linked List | 5/21 | 5 | 21 |
+| Trees | 5/29 | 5 | 29 |
 | Tries | 3/6 | 3 | 6 |
 | Heap | 5/13 | 5 | 13 |
 | Backtracking | 2/18 | 2 | 18 |
@@ -96,7 +96,7 @@ _Current streak: 🔥 18 day(s)_
 ### Binary Search
 
 - [x] Binary Search
-- [ ] Search a 2D Matrix
+- [x] Search a 2D Matrix
 - [ ] Koko Eating Bananas
 - [ ] Find Min in Rotated Sorted Array
 - [ ] Search in Rotated Sorted Array
@@ -115,7 +115,7 @@ _Current streak: 🔥 18 day(s)_
 - [x] Reverse Linked List
 - [x] Merge Two Sorted Lists
 - [x] Reorder List
-- [ ] Remove Nth Node From End
+- [x] Remove Nth Node From End
 - [x] Copy List with Random Pointer
 - [ ] Add Two Numbers
 - [ ] LRU Cache
@@ -140,7 +140,7 @@ _Current streak: 🔥 18 day(s)_
 - [x] Maximum Depth of Binary Tree
 - [x] Diameter of Binary Tree
 - [x] Balanced Binary Tree
-- [ ] Same Tree
+- [x] Same Tree
 - [ ] Subtree of Another Tree
 - [ ] Lowest Common Ancestor of BST
 - [ ] Binary Tree Level Order Traversal
