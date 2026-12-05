@@ -1,14 +1,14 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-12-04 12:19_  
-_Current streak: 🔥 19 day(s)_
+_Last updated: 2026-12-05 16:07_  
+_Current streak: 🔥 20 day(s)_
 
 ## Overview
 
-- **Attempted:** 81 / 228 problems
-- **Mastered:** 81
+- **Attempted:** 82 / 228 problems
+- **Mastered:** 82
 - **Still struggling:** 0
-- **Not yet attempted:** 147
+- **Not yet attempted:** 146
 
 ## Progress by Topic
 
@@ -23,7 +23,7 @@ _Current streak: 🔥 19 day(s)_
 | Trees | 5/29 | 5 | 29 |
 | Tries | 3/6 | 3 | 6 |
 | Heap | 5/13 | 5 | 13 |
-| Backtracking | 2/18 | 2 | 18 |
+| Backtracking | 3/18 | 3 | 18 |
 | Graphs | 5/20 | 5 | 20 |
 | 1D DP | 5/16 | 5 | 16 |
 | 2D DP | 6/11 | 6 | 11 |
@@ -195,7 +195,7 @@ _Current streak: 🔥 19 day(s)_
 
 - [x] Subsets
 - [x] Combination Sum
-- [ ] Permutations
+- [x] Permutations
 - [ ] Subsets II
 - [ ] Combination Sum II
 - [ ] Word Search

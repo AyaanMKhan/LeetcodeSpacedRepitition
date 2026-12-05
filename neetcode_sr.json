@@ -272,14 +272,15 @@
       ]
     },
     "Min Stack": {
-      "easiness": 2.65,
+      "easiness": 2.8,
       "difficulty": "Medium",
       "topic": "Stack",
-      "interval": 3,
-      "repetitions": 1,
-      "next_review": "2026-12-04",
-      "last_review": "2026-12-01",
+      "interval": 7,
+      "repetitions": 2,
+      "next_review": "2026-12-12",
+      "last_review": "2026-12-05",
       "recall_ratings": [
+        3,
         3
       ]
     },
@@ -821,14 +822,16 @@
       ]
     },
     "Design Twitter": {
-      "easiness": 2.5,
+      "easiness": 2.15,
       "difficulty": "Medium",
       "topic": "Heap",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "next_review": "2026-12-06",
+      "last_review": "2026-12-05",
+      "recall_ratings": [
+        1
+      ]
     },
     "Find Median from Data Stream": {
       "easiness": 2.5,
@@ -869,14 +872,16 @@
       ]
     },
     "Permutations": {
-      "easiness": 2.5,
+      "easiness": 2.65,
       "difficulty": "Medium",
       "topic": "Backtracking",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-08",
+      "last_review": "2026-12-05",
+      "recall_ratings": [
+        3
+      ]
     },
     "Subsets II": {
       "easiness": 2.5,
@@ -1688,14 +1693,15 @@
       ]
     },
     "Detect Squares": {
-      "easiness": 2.15,
+      "easiness": 1.8,
       "difficulty": "Medium",
       "topic": "Math & Geometry",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-05",
-      "last_review": "2026-12-04",
+      "next_review": "2026-12-06",
+      "last_review": "2026-12-05",
       "recall_ratings": [
+        1,
         1
       ]
     },
@@ -1806,14 +1812,16 @@
       "recall_ratings": []
     },
     "First Missing Positive": {
-      "easiness": 2.5,
+      "easiness": 2.15,
       "difficulty": "Hard",
       "topic": "Arrays & Hashing",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-09-22",
-      "last_review": null,
-      "recall_ratings": []
+      "next_review": "2026-12-06",
+      "last_review": "2026-12-05",
+      "recall_ratings": [
+        1
+      ]
     },
     "Majority Element": {
       "easiness": 2.5,
@@ -2588,21 +2596,21 @@
     "card_format_version": 2,
     "review_per_day": 1
   },
-  "streak": 19,
-  "last_session": "2026-12-04",
+  "streak": 20,
+  "last_session": "2026-12-05",
   "today_list": [
-    49,
-    30,
-    39,
-    72,
-    143
+    153,
+    143,
+    22,
+    73,
+    69
   ],
-  "today_date": "2026-12-04",
+  "today_date": "2026-12-05",
   "today_done": [
-    49,
-    30,
-    39,
-    72,
-    143
+    153,
+    143,
+    22,
+    73,
+    69
   ]
 }
