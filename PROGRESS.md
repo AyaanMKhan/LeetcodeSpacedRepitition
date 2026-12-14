@@ -1,14 +1,14 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-12-13 22:13_  
-_Current streak: 🔥 1 day(s)_
+_Last updated: 2026-12-14 09:07_  
+_Current streak: 🔥 2 day(s)_
 
 ## Overview
 
-- **Attempted:** 83 / 228 problems
-- **Mastered:** 83
+- **Attempted:** 85 / 228 problems
+- **Mastered:** 85
 - **Still struggling:** 0
-- **Not yet attempted:** 145
+- **Not yet attempted:** 143
 
 ## Progress by Topic
 
@@ -22,14 +22,14 @@ _Current streak: 🔥 1 day(s)_
 | Linked List | 5/21 | 5 | 21 |
 | Trees | 5/29 | 5 | 29 |
 | Tries | 3/6 | 3 | 6 |
-| Heap | 5/13 | 5 | 13 |
+| Heap | 6/13 | 6 | 13 |
 | Backtracking | 3/18 | 3 | 18 |
 | Graphs | 5/20 | 5 | 20 |
 | 1D DP | 6/16 | 6 | 16 |
 | 2D DP | 6/11 | 6 | 11 |
 | Greedy | 4/8 | 4 | 8 |
 | Intervals | 5/9 | 5 | 9 |
-| Math & Geometry | 7/9 | 7 | 9 |
+| Math & Geometry | 8/9 | 8 | 9 |
 | Bit Manipulation | 5/7 | 5 | 7 |
 
 ## Checklist
@@ -182,7 +182,7 @@ _Current streak: 🔥 1 day(s)_
 - [x] K Closest Points to Origin
 - [x] Kth Largest Element in an Array
 - [x] Task Scheduler
-- [ ] Design Twitter
+- [x] Design Twitter
 - [ ] Find Median from Data Stream
 - [ ] Rearrange String k Distance Apart
 - [ ] Find K Pairs with Smallest Sums
@@ -301,7 +301,7 @@ _Current streak: 🔥 1 day(s)_
 - [x] Pow(x, n)
 - [x] Multiply Strings
 - [ ] Detect Squares
-- [ ] Convert 1D Array Into 2D Array
+- [x] Convert 1D Array Into 2D Array
 
 ### Bit Manipulation
 
