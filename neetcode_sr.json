@@ -823,15 +823,16 @@
       ]
     },
     "Design Twitter": {
-      "easiness": 2.0,
+      "easiness": 1.85,
       "difficulty": "Medium",
       "topic": "Heap",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-08",
-      "last_review": "2026-12-07",
+      "next_review": "2026-12-14",
+      "last_review": "2026-12-13",
       "recall_ratings": [
         1,
+        2,
         2
       ]
     },
@@ -1214,14 +1215,16 @@
       ]
     },
     "Palindromic Substrings": {
-      "easiness": 2.5,
+      "easiness": 2.65,
       "difficulty": "Medium",
       "topic": "1D DP",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-16",
+      "last_review": "2026-12-13",
+      "recall_ratings": [
+        3
+      ]
     },
     "Decode Ways": {
       "easiness": 2.5,
@@ -1695,17 +1698,18 @@
       ]
     },
     "Detect Squares": {
-      "easiness": 1.65,
+      "easiness": 1.3,
       "difficulty": "Medium",
       "topic": "Math & Geometry",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-08",
-      "last_review": "2026-12-07",
+      "next_review": "2026-12-14",
+      "last_review": "2026-12-13",
       "recall_ratings": [
         1,
         1,
-        2
+        2,
+        1
       ]
     },
     "Single Number": {
@@ -1815,14 +1819,15 @@
       "recall_ratings": []
     },
     "First Missing Positive": {
-      "easiness": 1.8,
+      "easiness": 1.45,
       "difficulty": "Hard",
       "topic": "Arrays & Hashing",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-08",
-      "last_review": "2026-12-07",
+      "next_review": "2026-12-14",
+      "last_review": "2026-12-13",
       "recall_ratings": [
+        1,
         1,
         1
       ]
@@ -2584,14 +2589,15 @@
       "recall_ratings": []
     },
     "Convert 1D Array Into 2D Array": {
-      "easiness": 2.15,
+      "easiness": 1.8,
       "difficulty": "Easy",
       "topic": "Math & Geometry",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-08",
-      "last_review": "2026-12-07",
+      "next_review": "2026-12-14",
+      "last_review": "2026-12-13",
       "recall_ratings": [
+        1,
         1
       ]
     }
@@ -2603,20 +2609,20 @@
     "review_per_day": 1
   },
   "streak": 1,
-  "last_session": "2026-12-07",
+  "last_session": "2026-12-13",
   "today_list": [
+    104,
     229,
-    69,
     153,
-    143,
-    40
+    69,
+    143
   ],
-  "today_date": "2026-12-07",
+  "today_date": "2026-12-13",
   "today_done": [
+    104,
     229,
-    69,
     153,
-    143,
-    40
+    69,
+    143
   ]
 }

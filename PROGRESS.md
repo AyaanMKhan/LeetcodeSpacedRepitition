@@ -1,14 +1,14 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-12-07 23:00_  
+_Last updated: 2026-12-13 22:13_  
 _Current streak: 🔥 1 day(s)_
 
 ## Overview
 
-- **Attempted:** 82 / 228 problems
-- **Mastered:** 82
+- **Attempted:** 83 / 228 problems
+- **Mastered:** 83
 - **Still struggling:** 0
-- **Not yet attempted:** 146
+- **Not yet attempted:** 145
 
 ## Progress by Topic
 
@@ -25,7 +25,7 @@ _Current streak: 🔥 1 day(s)_
 | Heap | 5/13 | 5 | 13 |
 | Backtracking | 3/18 | 3 | 18 |
 | Graphs | 5/20 | 5 | 20 |
-| 1D DP | 5/16 | 5 | 16 |
+| 1D DP | 6/16 | 6 | 16 |
 | 2D DP | 6/11 | 6 | 11 |
 | Greedy | 4/8 | 4 | 8 |
 | Intervals | 5/9 | 5 | 9 |
@@ -242,7 +242,7 @@ _Current streak: 🔥 1 day(s)_
 - [x] House Robber
 - [x] House Robber II
 - [x] Longest Palindromic Substring
-- [ ] Palindromic Substrings
+- [x] Palindromic Substrings
 - [ ] Decode Ways
 - [ ] Coin Change
 - [ ] Maximum Product Subarray
