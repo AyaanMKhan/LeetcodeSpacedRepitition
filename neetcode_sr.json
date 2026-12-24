@@ -889,14 +889,16 @@
       ]
     },
     "Subsets II": {
-      "easiness": 2.5,
+      "easiness": 2.65,
       "difficulty": "Medium",
       "topic": "Backtracking",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-27",
+      "last_review": "2026-12-24",
+      "recall_ratings": [
+        3
+      ]
     },
     "Combination Sum II": {
       "easiness": 2.5,
@@ -1705,15 +1707,16 @@
       "topic": "Math & Geometry",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-16",
-      "last_review": "2026-12-15",
+      "next_review": "2026-12-25",
+      "last_review": "2026-12-24",
       "recall_ratings": [
         1,
         1,
         2,
         1,
         2,
-        1
+        1,
+        2
       ]
     },
     "Single Number": {
@@ -1828,13 +1831,14 @@
       "topic": "Arrays & Hashing",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-16",
-      "last_review": "2026-12-15",
+      "next_review": "2026-12-25",
+      "last_review": "2026-12-24",
       "recall_ratings": [
         1,
         1,
         1,
         2,
+        1,
         1
       ]
     },
@@ -1879,14 +1883,15 @@
       "recall_ratings": []
     },
     "3Sum Closest": {
-      "easiness": 2.35,
+      "easiness": 2.2,
       "difficulty": "Medium",
       "topic": "Two Pointers",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-16",
-      "last_review": "2026-12-15",
+      "next_review": "2026-12-25",
+      "last_review": "2026-12-24",
       "recall_ratings": [
+        2,
         2
       ]
     },
@@ -2337,14 +2342,15 @@
       ]
     },
     "Longest Word in Dictionary": {
-      "easiness": 1.8,
+      "easiness": 1.45,
       "difficulty": "Medium",
       "topic": "Tries",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-16",
-      "last_review": "2026-12-15",
+      "next_review": "2026-12-25",
+      "last_review": "2026-12-24",
       "recall_ratings": [
+        1,
         1,
         1
       ]
@@ -2620,21 +2626,21 @@
     "card_format_version": 2,
     "review_per_day": 1
   },
-  "streak": 3,
-  "last_session": "2026-12-15",
+  "streak": 1,
+  "last_session": "2026-12-24",
   "today_list": [
-    158,
-    203,
+    74,
     143,
     153,
-    62
+    203,
+    158
   ],
-  "today_date": "2026-12-15",
+  "today_date": "2026-12-24",
   "today_done": [
-    158,
-    203,
+    74,
     143,
     153,
-    62
+    203,
+    158
   ]
 }
