@@ -1,20 +1,20 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-12-24 08:29_  
-_Current streak: 🔥 1 day(s)_
+_Last updated: 2026-12-25 09:19_  
+_Current streak: 🔥 2 day(s)_
 
 ## Overview
 
-- **Attempted:** 86 / 228 problems
-- **Mastered:** 86
+- **Attempted:** 88 / 228 problems
+- **Mastered:** 88
 - **Still struggling:** 0
-- **Not yet attempted:** 142
+- **Not yet attempted:** 140
 
 ## Progress by Topic
 
 | Topic | Attempted | Mastered | Total |
 |---|---|---|---|
-| Arrays & Hashing | 9/14 | 9 | 14 |
+| Arrays & Hashing | 10/14 | 10 | 14 |
 | Two Pointers | 5/12 | 5 | 12 |
 | Sliding Window | 5/12 | 5 | 12 |
 | Stack | 3/9 | 3 | 9 |
@@ -29,7 +29,7 @@ _Current streak: 🔥 1 day(s)_
 | 2D DP | 6/11 | 6 | 11 |
 | Greedy | 4/8 | 4 | 8 |
 | Intervals | 5/9 | 5 | 9 |
-| Math & Geometry | 8/9 | 8 | 9 |
+| Math & Geometry | 9/9 | 9 | 9 |
 | Bit Manipulation | 5/7 | 5 | 7 |
 
 ## Checklist
@@ -45,7 +45,7 @@ _Current streak: 🔥 1 day(s)_
 - [x] Valid Sudoku
 - [x] Encode and Decode Strings
 - [x] Longest Consecutive Sequence
-- [ ] First Missing Positive
+- [x] First Missing Positive
 - [ ] Majority Element
 - [ ] Range Sum Query - Immutable
 - [ ] Find All Duplicates in an Array
@@ -300,7 +300,7 @@ _Current streak: 🔥 1 day(s)_
 - [x] Plus One
 - [x] Pow(x, n)
 - [x] Multiply Strings
-- [ ] Detect Squares
+- [x] Detect Squares
 - [x] Convert 1D Array Into 2D Array
 
 ### Bit Manipulation
