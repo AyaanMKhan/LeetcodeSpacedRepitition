@@ -1,21 +1,21 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-12-25 09:19_  
-_Current streak: 🔥 2 day(s)_
+_Last updated: 2026-12-26 10:43_  
+_Current streak: 🔥 3 day(s)_
 
 ## Overview
 
-- **Attempted:** 88 / 228 problems
-- **Mastered:** 88
+- **Attempted:** 89 / 228 problems
+- **Mastered:** 89
 - **Still struggling:** 0
-- **Not yet attempted:** 140
+- **Not yet attempted:** 139
 
 ## Progress by Topic
 
 | Topic | Attempted | Mastered | Total |
 |---|---|---|---|
 | Arrays & Hashing | 10/14 | 10 | 14 |
-| Two Pointers | 5/12 | 5 | 12 |
+| Two Pointers | 6/12 | 6 | 12 |
 | Sliding Window | 5/12 | 5 | 12 |
 | Stack | 3/9 | 3 | 9 |
 | Binary Search | 2/14 | 2 | 14 |
@@ -58,7 +58,7 @@ _Current streak: 🔥 2 day(s)_
 - [x] 3Sum
 - [x] Container With Most Water
 - [x] Trapping Rain Water
-- [ ] 3Sum Closest
+- [x] 3Sum Closest
 - [ ] Sort Colors
 - [ ] Rotate Array
 - [ ] Move Zeroes

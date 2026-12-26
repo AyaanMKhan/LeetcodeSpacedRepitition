@@ -206,17 +206,18 @@
       ]
     },
     "Longest Repeating Char Replacement": {
-      "easiness": 2.0,
+      "easiness": 2.15,
       "difficulty": "Medium",
       "topic": "Sliding Window",
-      "interval": 3,
-      "repetitions": 1,
-      "next_review": "2026-11-02",
-      "last_review": "2026-10-30",
+      "interval": 7,
+      "repetitions": 2,
+      "next_review": "2027-01-02",
+      "last_review": "2026-12-26",
       "recall_ratings": [
         1,
         2,
         2,
+        3,
         3
       ]
     },
@@ -839,15 +840,16 @@
       ]
     },
     "Find Median from Data Stream": {
-      "easiness": 2.15,
+      "easiness": 2.0,
       "difficulty": "Hard",
       "topic": "Heap",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-26",
-      "last_review": "2026-12-25",
+      "next_review": "2026-12-27",
+      "last_review": "2026-12-26",
       "recall_ratings": [
-        1
+        1,
+        2
       ]
     },
     "Subsets": {
@@ -1847,14 +1849,16 @@
       ]
     },
     "Majority Element": {
-      "easiness": 2.5,
+      "easiness": 2.35,
       "difficulty": "Easy",
       "topic": "Arrays & Hashing",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-09-22",
-      "last_review": null,
-      "recall_ratings": []
+      "next_review": "2026-12-27",
+      "last_review": "2026-12-26",
+      "recall_ratings": [
+        2
+      ]
     },
     "Range Sum Query - Immutable": {
       "easiness": 2.5,
@@ -1887,17 +1891,18 @@
       "recall_ratings": []
     },
     "3Sum Closest": {
-      "easiness": 2.05,
+      "easiness": 2.2,
       "difficulty": "Medium",
       "topic": "Two Pointers",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-12-26",
-      "last_review": "2026-12-25",
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2026-12-29",
+      "last_review": "2026-12-26",
       "recall_ratings": [
         2,
         2,
-        2
+        2,
+        3
       ]
     },
     "Sort Colors": {
@@ -2352,12 +2357,13 @@
       "topic": "Tries",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-26",
-      "last_review": "2026-12-25",
+      "next_review": "2026-12-27",
+      "last_review": "2026-12-26",
       "recall_ratings": [
         1,
         1,
         1,
+        2,
         2
       ]
     },
@@ -2632,21 +2638,21 @@
     "card_format_version": 2,
     "review_per_day": 1
   },
-  "streak": 2,
-  "last_session": "2026-12-25",
+  "streak": 3,
+  "last_session": "2026-12-26",
   "today_list": [
+    154,
     70,
-    153,
-    203,
     158,
-    143
+    203,
+    17
   ],
-  "today_date": "2026-12-25",
+  "today_date": "2026-12-26",
   "today_done": [
+    154,
     70,
-    153,
-    203,
     158,
-    143
+    203,
+    17
   ]
 }
