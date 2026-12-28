@@ -1,27 +1,27 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-12-26 10:43_  
-_Current streak: 🔥 3 day(s)_
+_Last updated: 2026-12-28 08:24_  
+_Current streak: 🔥 1 day(s)_
 
 ## Overview
 
-- **Attempted:** 89 / 228 problems
-- **Mastered:** 89
+- **Attempted:** 91 / 228 problems
+- **Mastered:** 91
 - **Still struggling:** 0
-- **Not yet attempted:** 139
+- **Not yet attempted:** 137
 
 ## Progress by Topic
 
 | Topic | Attempted | Mastered | Total |
 |---|---|---|---|
-| Arrays & Hashing | 10/14 | 10 | 14 |
+| Arrays & Hashing | 11/14 | 11 | 14 |
 | Two Pointers | 6/12 | 6 | 12 |
 | Sliding Window | 5/12 | 5 | 12 |
 | Stack | 3/9 | 3 | 9 |
 | Binary Search | 2/14 | 2 | 14 |
 | Linked List | 5/21 | 5 | 21 |
 | Trees | 5/29 | 5 | 29 |
-| Tries | 3/6 | 3 | 6 |
+| Tries | 4/6 | 4 | 6 |
 | Heap | 6/13 | 6 | 13 |
 | Backtracking | 4/18 | 4 | 18 |
 | Graphs | 5/20 | 5 | 20 |
@@ -46,7 +46,7 @@ _Current streak: 🔥 3 day(s)_
 - [x] Encode and Decode Strings
 - [x] Longest Consecutive Sequence
 - [x] First Missing Positive
-- [ ] Majority Element
+- [x] Majority Element
 - [ ] Range Sum Query - Immutable
 - [ ] Find All Duplicates in an Array
 - [ ] Find All Numbers Disappeared in an Array
@@ -171,7 +171,7 @@ _Current streak: 🔥 3 day(s)_
 - [x] Implement Trie (Prefix Tree)
 - [x] Design Add and Search Words
 - [x] Word Search II
-- [ ] Longest Word in Dictionary
+- [x] Longest Word in Dictionary
 - [ ] Prefix and Suffix Search
 - [ ] Index Pairs of a String
 
