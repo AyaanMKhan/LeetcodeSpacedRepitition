@@ -468,18 +468,19 @@
       ]
     },
     "Remove Nth Node From End": {
-      "easiness": 2.35,
+      "easiness": 2.5,
       "difficulty": "Medium",
       "topic": "Linked List",
-      "interval": 3,
-      "repetitions": 1,
-      "next_review": "2026-12-07",
-      "last_review": "2026-12-04",
+      "interval": 7,
+      "repetitions": 2,
+      "next_review": "2027-01-05",
+      "last_review": "2026-12-29",
       "recall_ratings": [
         2,
         2,
         3,
         2,
+        3,
         3
       ]
     },
@@ -602,15 +603,16 @@
       ]
     },
     "Subtree of Another Tree": {
-      "easiness": 2.15,
+      "easiness": 2.0,
       "difficulty": "Easy",
       "topic": "Trees",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-29",
-      "last_review": "2026-12-28",
+      "next_review": "2026-12-30",
+      "last_review": "2026-12-29",
       "recall_ratings": [
-        1
+        1,
+        2
       ]
     },
     "Lowest Common Ancestor of BST": {
@@ -843,17 +845,18 @@
       ]
     },
     "Find Median from Data Stream": {
-      "easiness": 1.65,
+      "easiness": 1.5,
       "difficulty": "Hard",
       "topic": "Heap",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-29",
-      "last_review": "2026-12-28",
+      "next_review": "2026-12-30",
+      "last_review": "2026-12-29",
       "recall_ratings": [
         1,
         2,
-        1
+        1,
+        2
       ]
     },
     "Subsets": {
@@ -1868,14 +1871,16 @@
       ]
     },
     "Range Sum Query - Immutable": {
-      "easiness": 2.5,
+      "easiness": 2.35,
       "difficulty": "Easy",
       "topic": "Arrays & Hashing",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-09-22",
-      "last_review": null,
-      "recall_ratings": []
+      "next_review": "2026-12-30",
+      "last_review": "2026-12-29",
+      "recall_ratings": [
+        2
+      ]
     },
     "Find All Duplicates in an Array": {
       "easiness": 2.5,
@@ -2396,14 +2401,15 @@
       "recall_ratings": []
     },
     "Rearrange String k Distance Apart": {
-      "easiness": 1.8,
+      "easiness": 1.45,
       "difficulty": "Hard",
       "topic": "Heap",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-29",
-      "last_review": "2026-12-28",
+      "next_review": "2026-12-30",
+      "last_review": "2026-12-29",
       "recall_ratings": [
+        1,
         1,
         1
       ]
@@ -2649,21 +2655,21 @@
     "card_format_version": 2,
     "review_per_day": 1
   },
-  "streak": 1,
-  "last_session": "2026-12-28",
+  "streak": 2,
+  "last_session": "2026-12-29",
   "today_list": [
+    155,
+    70,
     50,
     206,
-    82,
-    70,
-    61
+    39
   ],
-  "today_date": "2026-12-28",
+  "today_date": "2026-12-29",
   "today_done": [
+    155,
+    70,
     50,
     206,
-    82,
-    70,
-    61
+    39
   ]
 }
