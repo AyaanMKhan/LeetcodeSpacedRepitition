@@ -1,26 +1,26 @@
 # Neetcode 150 — Progress Report
 
-_Last updated: 2026-12-29 10:19_  
-_Current streak: 🔥 2 day(s)_
+_Last updated: 2026-12-31 10:15_  
+_Current streak: 🔥 1 day(s)_
 
 ## Overview
 
-- **Attempted:** 91 / 228 problems
-- **Mastered:** 91
+- **Attempted:** 93 / 228 problems
+- **Mastered:** 93
 - **Still struggling:** 0
-- **Not yet attempted:** 137
+- **Not yet attempted:** 135
 
 ## Progress by Topic
 
 | Topic | Attempted | Mastered | Total |
 |---|---|---|---|
-| Arrays & Hashing | 11/14 | 11 | 14 |
+| Arrays & Hashing | 12/14 | 12 | 14 |
 | Two Pointers | 6/12 | 6 | 12 |
 | Sliding Window | 5/12 | 5 | 12 |
 | Stack | 3/9 | 3 | 9 |
 | Binary Search | 2/14 | 2 | 14 |
 | Linked List | 5/21 | 5 | 21 |
-| Trees | 5/29 | 5 | 29 |
+| Trees | 6/29 | 6 | 29 |
 | Tries | 4/6 | 4 | 6 |
 | Heap | 6/13 | 6 | 13 |
 | Backtracking | 4/18 | 4 | 18 |
@@ -47,7 +47,7 @@ _Current streak: 🔥 2 day(s)_
 - [x] Longest Consecutive Sequence
 - [x] First Missing Positive
 - [x] Majority Element
-- [ ] Range Sum Query - Immutable
+- [x] Range Sum Query - Immutable
 - [ ] Find All Duplicates in an Array
 - [ ] Find All Numbers Disappeared in an Array
 
@@ -141,7 +141,7 @@ _Current streak: 🔥 2 day(s)_
 - [x] Diameter of Binary Tree
 - [x] Balanced Binary Tree
 - [x] Same Tree
-- [ ] Subtree of Another Tree
+- [x] Subtree of Another Tree
 - [ ] Lowest Common Ancestor of BST
 - [ ] Binary Tree Level Order Traversal
 - [ ] Binary Tree Right Side View

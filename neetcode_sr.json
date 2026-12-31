@@ -50,14 +50,15 @@
       ]
     },
     "Top K Frequent Elements": {
-      "easiness": 1.85,
+      "easiness": 2.0,
       "difficulty": "Medium",
       "topic": "Arrays & Hashing",
-      "interval": 3,
-      "repetitions": 1,
-      "next_review": "2026-10-01",
-      "last_review": "2026-09-28",
+      "interval": 7,
+      "repetitions": 2,
+      "next_review": "2027-01-07",
+      "last_review": "2026-12-31",
       "recall_ratings": [
+        3,
         3
       ]
     },
@@ -374,14 +375,16 @@
       ]
     },
     "Koko Eating Bananas": {
-      "easiness": 2.5,
+      "easiness": 2.15,
       "difficulty": "Medium",
       "topic": "Binary Search",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-05-24",
-      "last_review": null,
-      "recall_ratings": []
+      "next_review": "2027-01-01",
+      "last_review": "2026-12-31",
+      "recall_ratings": [
+        1
+      ]
     },
     "Find Min in Rotated Sorted Array": {
       "easiness": 2.5,
@@ -603,16 +606,17 @@
       ]
     },
     "Subtree of Another Tree": {
-      "easiness": 2.0,
+      "easiness": 2.15,
       "difficulty": "Easy",
       "topic": "Trees",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-12-30",
-      "last_review": "2026-12-29",
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2027-01-03",
+      "last_review": "2026-12-31",
       "recall_ratings": [
         1,
-        2
+        2,
+        3
       ]
     },
     "Lowest Common Ancestor of BST": {
@@ -1871,15 +1875,16 @@
       ]
     },
     "Range Sum Query - Immutable": {
-      "easiness": 2.35,
+      "easiness": 2.5,
       "difficulty": "Easy",
       "topic": "Arrays & Hashing",
-      "interval": 1,
-      "repetitions": 0,
-      "next_review": "2026-12-30",
-      "last_review": "2026-12-29",
+      "interval": 3,
+      "repetitions": 1,
+      "next_review": "2027-01-03",
+      "last_review": "2026-12-31",
       "recall_ratings": [
-        2
+        2,
+        3
       ]
     },
     "Find All Duplicates in an Array": {
@@ -2401,14 +2406,15 @@
       "recall_ratings": []
     },
     "Rearrange String k Distance Apart": {
-      "easiness": 1.45,
+      "easiness": 1.3,
       "difficulty": "Hard",
       "topic": "Heap",
       "interval": 1,
       "repetitions": 0,
-      "next_review": "2026-12-30",
-      "last_review": "2026-12-29",
+      "next_review": "2027-01-01",
+      "last_review": "2026-12-31",
       "recall_ratings": [
+        1,
         1,
         1,
         1
@@ -2655,21 +2661,21 @@
     "card_format_version": 2,
     "review_per_day": 1
   },
-  "streak": 2,
-  "last_session": "2026-12-29",
+  "streak": 1,
+  "last_session": "2026-12-31",
   "today_list": [
-    155,
-    70,
-    50,
+    31,
     206,
-    39
+    50,
+    155,
+    5
   ],
-  "today_date": "2026-12-29",
+  "today_date": "2026-12-31",
   "today_done": [
-    155,
-    70,
-    50,
+    31,
     206,
-    39
+    50,
+    155,
+    5
   ]
 }
